@@ -9,7 +9,6 @@ import silvia from "@/assets/professores/silvia.png";
 import raimundo from "@/assets/professores/raimundo.png";
 import rui from "@/assets/professores/rui.png";
 import sueli from "@/assets/professores/sueli.png";
-import eduarda from "@/assets/professores/eduarda.png";
 import anaLidia from "@/assets/professores/ana-lidia.png";
 import mariana from "@/assets/professores/mariana.png";
 import ruy from "@/assets/professores/ruy.png";
@@ -75,15 +74,6 @@ const PROFESSORES: Professor[] = [
     bio: [
       "Professora de Ginástica, Pilates Solo e Studio.",
       "Educadora Física e Fisioterapeuta.",
-    ],
-  },
-  {
-    name: "Eduarda Zalara",
-    role: "Professora de Yoga e Pilates Studio",
-    img: eduarda,
-    bio: [
-      "Professora de Yoga nos estilos Hatha Yoga, Yin e Vinyasa.",
-      "Professora de Pilates Studio.",
     ],
   },
   {

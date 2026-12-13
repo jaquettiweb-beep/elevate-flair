@@ -460,7 +460,7 @@ export const MODALITY_DATA: Record<string, ModalityData> = {
       "Equilíbrio e concentração",
       "Consciência respiratória",
     ],
-    schedule: "Terça e quinta às 7h / Sexta às 17h",
+    schedule: "Sexta às 17h",
     audience: "Todos os níveis",
   },
 };
